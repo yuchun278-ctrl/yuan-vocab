@@ -4,138 +4,233 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>國中 Vocabulary 英文單字練習｜元宇宙學習中心</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--mint:#bfe8d8;--mint2:#e6f5ef;--navy:#173a5e;--orange:#f28c28;--teal:#1b8a7a;--ink:#22303c;--muted:#6b7a86;--red:#d9534f;--green:#2e9e62}
+:root{
+  --bg:#d9ede6;--card:#ffffff;--ink:#22303c;--muted:#63756e;--navy:#1b3a8c;
+  --teal:#15917b;--orange:#f28c28;--green:#58a447;--mint:#cdeadd;--mint2:#eef6f2;
+  --opt-bg:#f3faf7;--opt-border:#bcd8cf;--input-border:#bcd8cf;--shadow:0 10px 32px rgba(27,58,140,.13);
+  --seg-bg:#e7f2ec;--stat-bg:#f3faf7;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#10231d;--card:#1c2d27;--ink:#eef6f2;--muted:#a9beb5;--navy:#8fb0ff;
+    --teal:#3ec9ab;--mint:#2c4a3f;--mint2:#243a32;--opt-bg:#22362e;--opt-border:#3d5c4f;
+    --input-border:#3d5c4f;--shadow:0 10px 32px rgba(0,0,0,.35);--seg-bg:#243a32;--stat-bg:#22362e;
+  }
+}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;background:linear-gradient(160deg,var(--mint2),#fff 55%);color:var(--ink);min-height:100vh;padding:16px}
-.wrap{max-width:560px;margin:0 auto}
-header{display:flex;align-items:center;gap:12px;padding:10px 4px 14px}
-header img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid var(--mint);background:#fff}
-header .brand{font-size:22px;font-weight:800;color:var(--navy);line-height:1.15}
-header .brand small{display:block;font-size:13px;font-weight:600;color:var(--teal);letter-spacing:.4px}
-h1{font-size:24px;color:var(--navy);text-align:center;margin:6px 0 16px}
-.card{background:#fff;border-radius:18px;box-shadow:0 6px 24px rgba(23,58,94,.10);padding:20px}
-label{display:block;font-size:14px;font-weight:700;color:var(--navy);margin:14px 0 6px}
-label:first-child{margin-top:0}
-input[type=text],input[type=password],select{width:100%;padding:12px;border:2px solid var(--mint);border-radius:12px;font-size:17px;background:#fff;color:var(--ink)}
+body{font-family:"Noto Sans TC",-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);min-height:100vh;padding:18px 14px 28px}
+.wrap{max-width:640px;margin:0 auto}
+.card{background:var(--card);border-radius:20px;box-shadow:var(--shadow);padding:24px 22px}
+.brand{display:flex;align-items:center;gap:14px}
+.brand img{width:76px;height:76px;border-radius:50%;object-fit:cover;flex:0 0 auto;background:#fff}
+.brand-name{font-size:21px;font-weight:900;color:var(--navy);line-height:1.2}
+.brand-en{font-family:"Nunito",sans-serif;font-size:11px;font-weight:800;color:var(--teal);letter-spacing:2.2px;margin-top:3px}
+.dots{display:flex;gap:6px;margin-top:7px}
+.dots span{width:10px;height:10px;border-radius:50%}
+.dots .d1{background:var(--orange)}.dots .d2{background:var(--green)}.dots .d3{background:var(--teal)}
+h1{font-family:"Nunito","Noto Sans TC",sans-serif;font-size:27px;font-weight:900;color:var(--navy);text-align:center;margin:18px 0 6px}
+.desc{text-align:center;color:var(--muted);font-size:14.5px;line-height:1.65;margin-bottom:6px}
+label{display:block;font-size:14px;font-weight:700;color:var(--navy);margin:16px 0 7px}
+input[type=text],input[type=password],select{width:100%;padding:12px 13px;border:1.5px solid var(--input-border);border-radius:12px;font-size:16.5px;background:var(--card);color:var(--ink);font-family:inherit}
 input:focus,select:focus{outline:none;border-color:var(--teal)}
-.btn{display:block;width:100%;padding:15px;border:none;border-radius:14px;font-size:19px;font-weight:800;cursor:pointer;margin-top:18px}
-.btn-start{background:var(--orange);color:#fff}
-.btn-weak{background:var(--mint2);color:var(--navy);border:2px solid var(--mint);font-size:17px}
-.btn-weak small{display:block;font-size:13px;font-weight:600;color:var(--muted);margin-top:2px}
+.seg{display:grid;gap:4px;background:var(--seg-bg);border-radius:13px;padding:4px}
+.seg.c3{grid-template-columns:repeat(3,1fr)}
+.seg.c2{grid-template-columns:repeat(2,1fr)}
+.seg button{border:none;background:transparent;color:var(--ink);font-family:inherit;font-size:15.5px;font-weight:700;padding:10px 4px;border-radius:10px;cursor:pointer}
+.seg button.active{background:#1b3a8c;color:#fff;box-shadow:0 2px 8px rgba(27,58,140,.3)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stats{display:flex;gap:8px;margin-top:16px}
+.stat{flex:1;background:var(--stat-bg);border:1px solid var(--opt-border);border-radius:12px;text-align:center;padding:9px 2px;font-size:13px;color:var(--muted);font-weight:700}
+.stat b{display:block;font-family:"Nunito",sans-serif;font-size:19px;font-weight:900;color:var(--navy)}
+.btn{display:block;width:100%;padding:15px;border:none;border-radius:14px;font-size:19px;font-weight:800;cursor:pointer;margin-top:16px;font-family:"Nunito","Noto Sans TC",sans-serif}
+.btn-main{background:#1b3a8c;color:#fff}
+.btn-weak{background:var(--card);color:var(--navy);border:1.5px solid var(--opt-border);font-size:17px}
+.btn-weak small{display:block;font-size:13px;font-weight:600;color:var(--muted);margin-top:2px;font-family:"Noto Sans TC",sans-serif}
 .btn:active{transform:scale(.99)}
-.err{color:var(--red);font-weight:700;text-align:center;margin-top:12px;min-height:20px}
-.progress{font-size:14px;color:var(--muted);font-weight:700;text-align:right;margin-bottom:8px}
-.prompt{font-size:38px;font-weight:800;color:var(--navy);text-align:center;padding:22px 6px;word-break:break-word}
-.prompt.zh{font-size:32px}
-.speaker{display:flex;align-items:center;justify-content:center;width:110px;height:110px;margin:14px auto;border-radius:50%;border:none;background:var(--mint);cursor:pointer}
-.speaker svg{width:56px;height:56px;fill:var(--navy)}
-.options{display:grid;gap:12px;margin-top:8px}
-.opt{padding:16px;border:2px solid var(--mint);border-radius:14px;background:#fff;font-size:20px;font-weight:700;color:var(--ink);cursor:pointer;text-align:center}
+.err{color:#d64545;font-weight:700;text-align:center;margin-top:12px;min-height:20px}
+.quiz-top{display:flex;justify-content:space-between;font-family:"Nunito",sans-serif;font-weight:800;color:var(--muted);font-size:15px}
+.quiz-top .score-now{color:var(--navy)}
+.bar{height:10px;border-radius:6px;background:var(--seg-bg);margin:10px 0 6px;overflow:hidden}
+.bar-fill{height:100%;width:0;border-radius:6px;background:linear-gradient(90deg,var(--orange),var(--green));transition:width .3s}
+.prompt{font-family:"Nunito","Noto Sans TC",sans-serif;font-size:40px;font-weight:900;color:var(--navy);text-align:center;padding:20px 6px 4px;word-break:break-word;min-height:72px}
+.prompt.zh{font-size:33px}
+.meta{text-align:center;color:var(--muted);font-size:14px;font-weight:600;margin-bottom:14px}
+.speaker{display:flex;align-items:center;justify-content:center;width:118px;height:118px;margin:12px auto 16px;border-radius:50%;border:none;background:var(--mint);cursor:pointer}
+.speaker svg{width:58px;height:58px;fill:#1b3a8c}
+@media (prefers-color-scheme:dark){.speaker svg{fill:#cfe4ff}}
+.options{display:grid;gap:11px}
+.opt{padding:15px 16px;border:1.5px solid var(--opt-border);border-radius:14px;background:var(--opt-bg);font-size:19px;font-weight:700;color:var(--ink);cursor:pointer;text-align:left;font-family:inherit}
+.opt .num{font-family:"Nunito",sans-serif;color:var(--muted);margin-right:8px}
 .opt:disabled{cursor:default;opacity:1}
-.opt.right{background:#e2f4e9;border-color:var(--green);color:var(--green)}
-.opt.wrong{background:#fdecea;border-color:var(--red);color:var(--red)}
-.feedback{text-align:center;margin-top:18px;font-size:22px;font-weight:800;min-height:30px}
-.feedback.ok{color:var(--green)} .feedback.no{color:var(--red)}
-.answer{text-align:center;font-size:20px;font-weight:700;color:var(--navy);margin-top:6px;min-height:26px}
-.btn-next{background:var(--teal);color:#fff}
-.report{position:relative;border:3px solid var(--navy);border-radius:18px;background:#fff;padding:22px;overflow:hidden}
-.report .wm{position:absolute;right:-24px;bottom:-24px;width:170px;height:170px;border-radius:50%;opacity:.08;pointer-events:none}
-.report-head{display:flex;align-items:center;gap:12px}
-.report-head img{width:52px;height:52px;border-radius:50%;object-fit:cover}
-.report-head .brand{font-size:19px;font-weight:800;color:var(--navy)}
-.report-head .brand small{display:block;font-size:12px;color:var(--teal);font-weight:600}
-.report h2{text-align:center;color:var(--navy);font-size:23px;margin:14px 0 4px}
+.opt.right{background:#e6f4dc;border-color:#7ab648;color:#3d6b14}
+.opt.right .num{color:#3d6b14}
+.opt.wrong{background:#fdecec;border-color:#e05252;color:#a32626}
+.opt.wrong .num{color:#a32626}
+.feedback{margin-top:16px;border-radius:14px;padding:14px 16px;text-align:center;display:none}
+.feedback.show{display:block}
+.feedback.ok{background:#e6f4dc;color:#3d6b14}
+.feedback.no{background:#fdecec;color:#a32626}
+.feedback .fb-title{font-family:"Nunito","Noto Sans TC",sans-serif;font-size:21px;font-weight:900}
+.feedback .fb-answer{font-size:18px;font-weight:700;margin-top:4px}
+.home-link{display:block;margin:18px auto 0;background:none;border:none;color:var(--muted);font-size:15px;font-weight:700;text-decoration:underline;cursor:pointer;font-family:"Nunito","Noto Sans TC",sans-serif}
+.report{position:relative;border:2.5px solid #1b3a8c;border-radius:20px;background:var(--card);padding:24px 22px;overflow:hidden;box-shadow:var(--shadow)}
+.report .wm{position:absolute;right:-46px;bottom:-46px;width:230px;height:230px;border-radius:50%;opacity:.07;pointer-events:none}
+.report h2{text-align:center;color:var(--navy);font-size:23px;font-weight:900;margin:16px 0 6px}
 .divider{height:5px;border-radius:3px;background:var(--mint);margin:12px 0}
-.report .row{display:flex;justify-content:space-between;padding:7px 2px;font-size:17px}
-.report .row b{color:var(--navy)}
-.score{font-size:34px;font-weight:800;color:var(--orange);text-align:center;margin:8px 0}
-.wronglist{margin-top:8px;font-size:17px;line-height:1.7}
-.wronglist .t{font-weight:800;color:var(--navy)}
+.report .rrow{display:flex;justify-content:space-between;gap:14px;padding:7px 2px;font-size:16.5px;position:relative}
+.report .rrow span{color:var(--muted);font-weight:600;flex:0 0 auto}
+.report .rrow b{color:var(--ink);text-align:right}
+.report .rrow b.pct{color:var(--orange);font-family:"Nunito",sans-serif;font-size:21px;font-weight:900}
+.wrongbox{margin-top:14px;background:#fdecec;border-radius:14px;padding:14px 16px;position:relative}
+.wrongbox .t{font-weight:900;color:#a32626;margin-bottom:6px}
+.wrongbox .item{font-size:16.5px;line-height:1.75;color:#5c2b2b}
+.wrongbox.allright{background:#e6f4dc}
+.wrongbox.allright .t{color:#3d6b14;margin-bottom:0}
+.shot{text-align:center;color:var(--muted);font-weight:700;font-size:15px;margin-top:16px;position:relative}
 .hidden{display:none!important}
-.note{text-align:center;color:var(--muted);font-size:13px;margin-top:14px}
 </style>
 </head>
 <body>
 <div class="wrap">
-<header>
-<img id="logoImg" alt="元宇宙學習中心 logo">
-<div class="brand">元宇宙學習中心<small>Yuan Learning Center</small></div>
-</header>
 
 <!-- 密碼門 -->
 <section id="gate" class="card hidden">
-<h1>國中 Vocabulary 英文單字練習</h1>
-<label for="pw">Password 密碼</label>
-<input type="password" id="pw" inputmode="numeric" autocomplete="off" placeholder="請輸入密碼">
-<button class="btn btn-start" id="pwBtn">Enter 進入</button>
-<div class="err" id="pwErr"></div>
+  <div class="brand">
+    <img class="logo-img" alt="元宇宙學習中心 logo">
+    <div>
+      <div class="brand-name">元宇宙學習中心</div>
+      <div class="brand-en">YUAN LEARNING CENTER</div>
+      <div class="dots"><span class="d1"></span><span class="d2"></span><span class="d3"></span></div>
+    </div>
+  </div>
+  <h1>國中 Vocabulary 英文單字練習</h1>
+  <p class="desc">請輸入密碼進入練習</p>
+  <label for="pw">Password 密碼</label>
+  <input type="password" id="pw" inputmode="numeric" autocomplete="off" placeholder="請輸入密碼">
+  <button class="btn btn-main" id="pwBtn">Enter 進入</button>
+  <div class="err" id="pwErr"></div>
 </section>
 
 <!-- 首頁 -->
-<section id="home" class="hidden">
-<h1>國中 Vocabulary 英文單字練習</h1>
-<div class="card">
-<label for="name">Name</label>
-<input type="text" id="name" autocomplete="off" placeholder="Your name">
-<label for="version">Version</label>
-<select id="version"><option>南一</option><option>翰林</option><option>康軒</option></select>
-<label for="book">Book</label>
-<select id="book"><option value="1">Book 1</option></select>
-<label for="lesson">Lesson</label>
-<select id="lesson"><option value="0">全部 All</option><option value="1">Lesson 1</option><option value="2">Lesson 2</option><option value="3">Lesson 3</option><option value="4">Lesson 4</option><option value="5">Lesson 5</option><option value="6">Lesson 6</option></select>
-<label for="type">Type</label>
-<select id="type">
-<option value="ench">EN → CH</option>
-<option value="chen">CH → EN</option>
-<option value="mixed">Mixed 混合出題</option>
-<option value="listen">Listen 聽音選字</option>
-</select>
-<label for="count">Questions</label>
-<select id="count"><option value="10">10</option><option value="20">20</option><option value="0">全部 All</option></select>
-<button class="btn btn-start" id="startBtn">Start</button>
-<button class="btn btn-weak" id="weakBtn">Weak words<small>答錯＋未答</small></button>
-<div class="err" id="homeErr"></div>
-</div>
+<section id="home" class="card hidden">
+  <div class="brand">
+    <img class="logo-img" alt="元宇宙學習中心 logo">
+    <div>
+      <div class="brand-name">元宇宙學習中心</div>
+      <div class="brand-en">YUAN LEARNING CENTER</div>
+      <div class="dots"><span class="d1"></span><span class="d2"></span><span class="d3"></span></div>
+    </div>
+  </div>
+  <h1>國中 Vocabulary 英文單字練習</h1>
+  <p class="desc">南一、翰林、康軒三版本・國一到國三第 1–6 冊<br>共 3,845 字，選好範圍就可以開始練習</p>
+
+  <label for="name">Name</label>
+  <input type="text" id="name" autocomplete="off" placeholder="Your name">
+
+  <label>Version</label>
+  <div class="seg c3" id="versionSeg">
+    <button type="button" data-v="南一" class="active">南一版</button>
+    <button type="button" data-v="翰林">翰林版</button>
+    <button type="button" data-v="康軒">康軒版</button>
+  </div>
+
+  <div class="row2">
+    <div>
+      <label for="book">Book</label>
+      <select id="book">
+        <option value="1">Book 1（國一上）</option>
+        <option value="2">Book 2（國一下）</option>
+        <option value="3">Book 3（國二上）</option>
+        <option value="4">Book 4（國二下）</option>
+        <option value="5">Book 5（國三上）</option>
+        <option value="6">Book 6（國三下）</option>
+      </select>
+    </div>
+    <div>
+      <label for="lesson">Lesson</label>
+      <select id="lesson"></select>
+    </div>
+  </div>
+
+  <label>Type</label>
+  <div class="seg c2" id="typeSeg">
+    <button type="button" data-v="ench" class="active">EN → CH</button>
+    <button type="button" data-v="chen">CH → EN</button>
+    <button type="button" data-v="listen">Listen 聽音選字</button>
+    <button type="button" data-v="mixed">Mixed 混合出題</button>
+  </div>
+
+  <label>Questions</label>
+  <div class="seg c3" id="countSeg">
+    <button type="button" data-v="10">10</button>
+    <button type="button" data-v="20" class="active">20</button>
+    <button type="button" data-v="0">All</button>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><b id="statRange">0</b>目前範圍字數</div>
+    <div class="stat"><b id="statCorrect">0</b>已答對</div>
+    <div class="stat"><b id="statWeak">0</b>未作答數</div>
+  </div>
+
+  <button class="btn btn-main" id="startBtn">Start</button>
+  <button class="btn btn-weak" id="weakBtn">未作答<small>答錯＋未答</small></button>
+  <div class="err" id="homeErr"></div>
 </section>
 
 <!-- 作答 -->
 <section id="quiz" class="card hidden">
-<div class="progress" id="progress"></div>
-<div class="prompt" id="prompt"></div>
-<button class="speaker hidden" id="speakerBtn" aria-label="再聽一次">
-<svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>
-</button>
-<div class="options" id="options"></div>
-<div class="feedback" id="feedback"></div>
-<div class="answer" id="answerLine"></div>
-<button class="btn btn-next hidden" id="nextBtn">Next</button>
+  <div class="quiz-top"><span id="qProgress">Question 1/20</span><span class="score-now" id="qScore">Score 0</span></div>
+  <div class="bar"><div class="bar-fill" id="barFill"></div></div>
+  <div class="prompt" id="prompt"></div>
+  <button class="speaker hidden" id="speakerBtn" aria-label="再聽一次">
+    <svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>
+  </button>
+  <div class="meta" id="qMeta"></div>
+  <div class="options" id="options"></div>
+  <div class="feedback" id="feedback">
+    <div class="fb-title" id="fbTitle"></div>
+    <div class="fb-answer" id="fbAnswer"></div>
+  </div>
+  <button class="home-link" id="quizHomeBtn">Home</button>
 </section>
 
 <!-- 報告 -->
 <section id="report" class="hidden">
-<div class="report">
-<img class="wm" id="wmImg" alt="">
-<div class="report-head">
-<img id="reportLogo" alt="logo">
-<div class="brand">元宇宙學習中心<small>Yuan Learning Center</small></div>
-</div>
-<h2>單字練習報告 Report</h2>
-<div class="divider"></div>
-<div class="row"><span>Name</span><b id="rName"></b></div>
-<div class="row"><span>Version / Book</span><b id="rVersion"></b></div>
-<div class="row"><span>Lesson</span><b id="rLesson"></b></div>
-<div class="row"><span>Type</span><b id="rType"></b></div>
-<div class="score" id="rScore"></div>
-<div class="row"><span>Score</span><b id="rDetail"></b></div>
-<div class="divider"></div>
-<div class="wronglist" id="rWrong"></div>
-</div>
-<button class="btn btn-start" id="againBtn">Again</button>
-<button class="btn btn-weak" id="reviewBtn">Review mistakes 只練錯題</button>
-<button class="btn btn-weak" id="homeBtn">Home</button>
+  <div class="report">
+    <img class="wm logo-img" alt="">
+    <div class="brand">
+      <img class="logo-img" alt="元宇宙學習中心 logo">
+      <div>
+        <div class="brand-name">元宇宙學習中心</div>
+        <div class="brand-en">YUAN LEARNING CENTER</div>
+        <div class="dots"><span class="d1"></span><span class="d2"></span><span class="d3"></span></div>
+      </div>
+    </div>
+    <h2>單字練習報告 Report</h2>
+    <div class="divider"></div>
+    <div class="rrow"><span>學生姓名</span><b id="rName"></b></div>
+    <div class="rrow"><span>日期時間</span><b id="rDate"></b></div>
+    <div class="rrow"><span>練習範圍</span><b id="rRange"></b></div>
+    <div class="rrow"><span>題型</span><b id="rType"></b></div>
+    <div class="rrow"><span>成績</span><b id="rScore"></b></div>
+    <div class="rrow"><span>正確率</span><b class="pct" id="rPct"></b></div>
+    <div class="rrow"><span>作答時間</span><b id="rTime"></b></div>
+    <div class="wrongbox" id="rWrongBox">
+      <div class="t" id="rWrongTitle">錯字</div>
+      <div id="rWrongList"></div>
+    </div>
+    <p class="shot">請截圖這張成績報告，傳給老師</p>
+  </div>
+  <button class="btn btn-main" id="reviewBtn">Review mistakes 只練錯題</button>
+  <button class="btn btn-weak" id="againBtn">Again</button>
+  <button class="btn btn-weak" id="homeBtn">Home</button>
 </section>
-<p class="note">元宇宙學習中心 Yuan Learning Center</p>
+
 </div>
 
 <script src="data.js"></script>
@@ -144,7 +239,7 @@ input:focus,select:focus{outline:none;border-color:var(--teal)}
 "use strict";
 var RECORD_ENDPOINT = ""; /* 之後接 Google Apps Script 網址 */
 var LOGO_SRC = "data:image/jpeg;base64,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";
-["logoImg","wmImg","reportLogo"].forEach(function(id){document.getElementById(id).src=LOGO_SRC;});
+Array.prototype.forEach.call(document.querySelectorAll(".logo-img"),function(img){img.src=LOGO_SRC;});
 var $=function(id){return document.getElementById(id);};
 function show(id){["gate","home","quiz","report"].forEach(function(s){$(s).classList.toggle("hidden",s!==id);});window.scrollTo(0,0);}
 
@@ -155,9 +250,8 @@ function tryEnter(){
 }
 $("pwBtn").addEventListener("click",tryEnter);
 $("pw").addEventListener("keydown",function(e){if(e.key==="Enter")tryEnter();});
-if(sessionStorage.getItem("yuanVocabUnlocked")==="1"){show("home");}else{show("gate");}
 
-/* 發音 */
+/* 發音：聲音 1 預錄音檔 chunk 動態載入，查無退回裝置語音 */
 var currentAudio=null, chunkPromises={};
 function stopAudio(){if(currentAudio){try{currentAudio.pause();}catch(e){}currentAudio=null;}if(window.speechSynthesis)speechSynthesis.cancel();}
 function speakFallback(word){
@@ -191,43 +285,114 @@ function playWord(word){
   }).catch(function(){speakFallback(word);});
 }
 
-/* 資料與出題 */
+/* 資料與狀態 */
+var GRADE_LABEL={1:"國一上",2:"國一下",3:"國二上",4:"國二下",5:"國三上",6:"國三下"};
+var controls={version:"南一",type:"ench",count:20};
+var progressByName={}; /* session-only，依姓名分開，不寫 localStorage */
+var session=null;
+var autoTimer=null;
+function clearAutoTimer(){if(autoTimer){clearTimeout(autoTimer);autoTimer=null;}}
 function isRecognition(e){return /認讀|認識就好|recognition/i.test(e.level||"");}
+function isCulture(pub,book,lesson){return pub==="翰林"&&(((book===2||book===3||book===4)&&lesson===7)||(book===6&&lesson===5));}
 function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
-function selectedPool(){
-  var pub=$("version").value,book=parseInt($("book").value,10),lesson=parseInt($("lesson").value,10);
-  return window.VOCAB.filter(function(e){return e.pub===pub&&e.book===book&&(lesson===0||e.lesson===lesson);});
-}
 function keyOf(e){return e.pub+"|"+e.book+"|"+e.lesson+"|"+e.w.toLowerCase();}
-function loadProgress(name){
-  try{return JSON.parse(localStorage.getItem("yuanVocabProgress::"+name)||"{}");}catch(e){return{};}
+function progressOf(name){if(!progressByName[name])progressByName[name]={};return progressByName[name];}
+function lessonsOf(pub,book){
+  var ls=[];
+  window.VOCAB.forEach(function(e){if(e.pub===pub&&e.book===book&&ls.indexOf(e.lesson)<0)ls.push(e.lesson);});
+  return ls.sort(function(a,b){return a-b;});
 }
-function saveProgress(name,p){try{localStorage.setItem("yuanVocabProgress::"+name,JSON.stringify(p));}catch(e){}}
-function pickDistractors(entry,dir){
-  var pool=window.VOCAB.filter(function(e){return e.pub===entry.pub&&e.book===entry.book&&keyOf(e)!==keyOf(entry);});
-  function score(e){var s=0;if(e.lesson===entry.lesson)s+=2;if(e.p===entry.p)s+=2;return s;}
-  pool=shuffle(pool).sort(function(a,b){return score(b)-score(a);});
-  var out=[],seen={};
-  seen[dir==="chen"?entry.w.toLowerCase():entry.m]=true;
-  for(var i=0;i<pool.length&&out.length<3;i++){
-    var e=pool[i];
+function refreshLessons(){
+  var pub=controls.version,book=parseInt($("book").value,10);
+  var prev=$("lesson").value;
+  var lessons=lessonsOf(pub,book);
+  var regular=lessons.filter(function(l){return !isCulture(pub,book,l);});
+  var sel=$("lesson");sel.innerHTML="";
+  function add(value,text){var o=document.createElement("option");o.value=value;o.textContent=text;sel.appendChild(o);}
+  add("all","全冊");
+  for(var i=0;i+1<regular.length;i+=2)add("pair:"+regular[i]+"-"+regular[i+1],"第 "+regular[i]+"–"+regular[i+1]+" 課（段考範圍）");
+  regular.forEach(function(l){add("lesson:"+l,"只練第 "+l+" 課");});
+  lessons.forEach(function(l){if(isCulture(pub,book,l))add("lesson:"+l,"只練 Culture");});
+  var values=Array.prototype.map.call(sel.options,function(o){return o.value;});
+  sel.value=values.indexOf(prev)>=0?prev:"all";
+  updateStats();
+}
+function rangePool(){
+  var pub=controls.version,book=parseInt($("book").value,10),v=$("lesson").value||"all";
+  return window.VOCAB.filter(function(e){
+    if(e.pub!==pub||e.book!==book)return false;
+    if(v==="all")return true;
+    if(v.indexOf("pair:")===0){var p=v.slice(5).split("-");return e.lesson>=parseInt(p[0],10)&&e.lesson<=parseInt(p[1],10);}
+    return e.lesson===parseInt(v.slice(7),10);
+  });
+}
+function lessonLabel(){
+  var v=$("lesson").value||"all",book=parseInt($("book").value,10);
+  if(v==="all")return "全冊";
+  if(v.indexOf("pair:")===0){var p=v.slice(5).split("-");return "第 "+p[0]+"–"+p[1]+" 課（段考範圍）";}
+  var l=parseInt(v.slice(7),10);
+  return isCulture(controls.version,book,l)?"Culture":"第 "+l+" 課";
+}
+function rangeLabel(){
+  var book=parseInt($("book").value,10);
+  return controls.version+"版 Book "+book+"（"+GRADE_LABEL[book]+"）・"+lessonLabel();
+}
+function updateStats(){
+  var pool=rangePool();
+  var name=$("name").value.trim();
+  var prog=name?progressOf(name):{};
+  var correct=pool.filter(function(e){return prog[keyOf(e)]==="correct";}).length;
+  $("statRange").textContent=pool.length;
+  $("statCorrect").textContent=correct;
+  $("statWeak").textContent=pool.length-correct;
+}
+function segWire(id,key,parse,after){
+  $(id).addEventListener("click",function(ev){
+    var b=ev.target.closest("button");if(!b)return;
+    Array.prototype.forEach.call($(id).children,function(x){x.classList.toggle("active",x===b);});
+    controls[key]=parse?parse(b.dataset.v):b.dataset.v;
+    if(after)after();
+  });
+}
+segWire("versionSeg","version",null,refreshLessons);
+segWire("typeSeg","type",null,updateStats);
+segWire("countSeg","count",function(v){return parseInt(v,10);},updateStats);
+$("book").addEventListener("change",refreshLessons);
+$("lesson").addEventListener("change",updateStats);
+$("name").addEventListener("input",updateStats);
+refreshLessons();
+
+/* 出題 */
+function pickDistractors(entry,dir,pool){
+  var candidates=pool.filter(function(e){
+    return keyOf(e)!==keyOf(entry)&&e.w.toLowerCase()!==entry.w.toLowerCase();
+  });
+  function score(e){
+    if(e.lesson===entry.lesson&&e.p===entry.p)return 3;
+    if(e.p===entry.p)return 2;
+    if(e.lesson===entry.lesson)return 1;
+    return 0;
+  }
+  candidates=shuffle(candidates).sort(function(a,b){return score(b)-score(a);});
+  var out=[],seenWords={},seenMeanings={};
+  seenWords[entry.w.toLowerCase()]=true;seenMeanings[entry.m]=true;
+  for(var i=0;i<candidates.length&&out.length<3;i++){
+    var e=candidates[i];
     if(dir==="chen"){
-      if(seen[e.w.toLowerCase()])continue;
-      if(e.m===entry.m)continue; /* 中文重疊，避免雙重正解 */
-      seen[e.w.toLowerCase()]=true;
+      if(isRecognition(e))continue; /* CH→EN 干擾項排除認讀字 */
+      if(seenWords[e.w.toLowerCase()]||seenMeanings[e.m])continue;
     }else{
-      if(seen[e.m])continue;
-      if(e.w.toLowerCase()===entry.w.toLowerCase())continue;
-      seen[e.m]=true;
+      if(seenMeanings[e.m])continue; /* 中文重疊，避免雙重正解 */
     }
+    seenWords[e.w.toLowerCase()]=true;seenMeanings[e.m]=true;
     out.push(e);
   }
   return out;
 }
-
-var session=null;
-function startRound(entries,typeLabel,meta){
-  var type=$("type").value;
+function typeZh(t){return {ench:"看英選中",chen:"看中選英",mixed:"混合出題",listen:"聽音選字"}[t];}
+function startRound(entries,meta){
+  clearAutoTimer();
+  var type=meta.type;
   var questions=entries.map(function(e){
     var dir;
     if(type==="listen")dir="listen";
@@ -236,26 +401,33 @@ function startRound(entries,typeLabel,meta){
     else dir="ench";
     return {entry:e,dir:dir};
   });
-  session={name:meta.name,version:meta.version,book:meta.book,lessonLabel:meta.lessonLabel,type:type,typeLabel:typeLabel,
-    questions:questions,idx:0,correct:0,wrong:[],answered:false,entries:entries};
+  session={name:meta.name,type:type,typeLabel:meta.typeLabel,rangeLabel:meta.rangeLabel,
+    rangePool:meta.rangePool,entries:entries,questions:questions,idx:0,correct:0,wrong:[],
+    answered:false,startedAt:Date.now(),finishedAt:null};
   show("quiz");renderQuestion();
 }
 function renderQuestion(){
   var q=session.questions[session.idx],e=q.entry;
   session.answered=false;
-  $("progress").textContent=(session.idx+1)+" / "+session.questions.length;
-  $("feedback").textContent="";$("feedback").className="feedback";
-  $("answerLine").textContent="";$("nextBtn").classList.add("hidden");
+  $("qProgress").textContent="Question "+(session.idx+1)+"/"+session.questions.length;
+  $("qScore").textContent="Score "+session.correct;
+  $("barFill").style.width=(session.idx/session.questions.length*100)+"%";
+  $("feedback").className="feedback";
   var prompt=$("prompt");
   $("speakerBtn").classList.toggle("hidden",q.dir!=="listen");
   if(q.dir==="chen"){prompt.textContent=e.m;prompt.className="prompt zh";}
   else if(q.dir==="listen"){prompt.textContent="";prompt.className="prompt";}
   else{prompt.textContent=e.w;prompt.className="prompt";}
-  var opts=shuffle([e].concat(pickDistractors(e,q.dir==="chen"?"chen":"ench")));
+  var lessonText=isCulture(e.pub,e.book,e.lesson)?"Culture":"Lesson "+e.lesson;
+  $("qMeta").textContent=e.p+"・"+e.pub+"版 Book "+e.book+"（"+GRADE_LABEL[e.book]+"）・"+lessonText;
+  var opts=shuffle([e].concat(pickDistractors(e,q.dir==="chen"?"chen":"ench",session.rangePool)));
   var box=$("options");box.innerHTML="";
-  opts.forEach(function(o){
+  opts.forEach(function(o,i){
     var b=document.createElement("button");b.className="opt";
-    b.textContent=(q.dir==="chen")?o.w:o.m;
+    var num=document.createElement("span");num.className="num";num.textContent=(i+1)+".";
+    b.appendChild(num);
+    b.appendChild(document.createTextNode(q.dir==="chen"?o.w:o.m));
+    b.dataset.key=keyOf(o);
     b.addEventListener("click",function(){answer(b,o);});
     box.appendChild(b);
   });
@@ -265,96 +437,132 @@ $("speakerBtn").addEventListener("click",function(){
   if(session)playWord(session.questions[session.idx].entry.w);
 });
 function answer(btn,chosen){
-  if(session.answered)return;session.answered=true;
+  if(!session||session.answered)return;session.answered=true;
   var q=session.questions[session.idx],e=q.entry;
   var ok=keyOf(chosen)===keyOf(e);
   Array.prototype.forEach.call($("options").children,function(b){
     b.disabled=true;
-    var isCorrect=(q.dir==="chen")?(b.textContent===e.w):(b.textContent===e.m);
-    if(isCorrect)b.classList.add("right");
+    if(b.dataset.key===keyOf(e))b.classList.add("right");
   });
   if(!ok)btn.classList.add("wrong");
   if(ok)session.correct++;else session.wrong.push(e);
-  var prog=loadProgress(session.name);
-  prog[keyOf(e)]=ok?"correct":"wrong";
-  saveProgress(session.name,prog);
-  $("feedback").textContent=ok?"Correct!":"Try again!";
-  $("feedback").className="feedback "+(ok?"ok":"no");
-  $("answerLine").textContent=e.w+" = "+e.m;
-  $("nextBtn").textContent=(session.idx+1>=session.questions.length)?"Finish":"Next";
-  $("nextBtn").classList.remove("hidden");
+  progressOf(session.name)[keyOf(e)]=ok?"correct":"wrong";
+  $("qScore").textContent="Score "+session.correct;
+  $("barFill").style.width=((session.idx+1)/session.questions.length*100)+"%";
+  if(q.dir==="listen"){$("prompt").textContent=e.w;}
+  $("fbTitle").textContent=ok?"✓ Correct!":"✗ Try again!";
+  $("fbAnswer").textContent=e.w+"（"+e.p+"）= "+e.m;
+  $("feedback").className="feedback show "+(ok?"ok":"no");
   playWord(e.w);
+  // 不管答對答錯：顯示回饋（答錯也顯示正確答案）、自動唸正確單字，停留 2 秒自動跳下一題（最後一題自動進報告），不需 Next 按鈕
+  var s=session,idx=session.idx;
+  clearAutoTimer();
+  autoTimer=setTimeout(function(){
+    autoTimer=null;
+    if(!session||session!==s||session.idx!==idx||!session.answered)return;
+    advance();
+  },2000);
 }
-$("nextBtn").addEventListener("click",function(){
+function advance(){
+  clearAutoTimer();
   stopAudio();
   if(session.idx+1>=session.questions.length)finish();
   else{session.idx++;renderQuestion();}
+}
+document.addEventListener("keydown",function(ev){
+  if($("quiz").classList.contains("hidden")||!session)return;
+  if(!session.answered&&["1","2","3","4"].indexOf(ev.key)>=0){
+    var b=$("options").children[parseInt(ev.key,10)-1];
+    if(b)b.click();
+  }
 });
-function typeLabelOf(t){return {ench:"EN → CH",chen:"CH → EN",mixed:"Mixed 混合出題",listen:"聽音選字"}[t];}
-function lessonLabel(){var v=$("lesson").value;return v==="0"?"全部 All":"Lesson "+v;}
-function metaOf(name){return{name:name,version:$("version").value,book:parseInt($("book").value,10),lessonLabel:lessonLabel()};}
 function requireName(){
   var name=$("name").value.trim();
   if(!name){$("homeErr").textContent="Please enter your name 請先輸入姓名";$("name").focus();return null;}
   $("homeErr").textContent="";return name;
 }
+function currentMeta(name,suffix){
+  return {name:name,type:controls.type,
+    typeLabel:typeZh(controls.type)+(suffix||""),
+    rangeLabel:rangeLabel(),rangePool:rangePool()};
+}
 $("startBtn").addEventListener("click",function(){
   var name=requireName();if(!name)return;
-  var type=$("type").value;
-  var pool=selectedPool();
-  if(type==="chen")pool=pool.filter(function(e){return !isRecognition(e);});
-  pool=shuffle(pool);
-  var n=parseInt($("count").value,10);
-  if(n>0)pool=pool.slice(0,n);
-  if(!pool.length){$("homeErr").textContent="這個範圍沒有題目";return;}
-  startRound(pool,typeLabelOf(type),metaOf(name));
+  var pool=rangePool();
+  var entries=controls.type==="chen"?pool.filter(function(e){return !isRecognition(e);}):pool.slice();
+  entries=shuffle(entries);
+  if(controls.count>0)entries=entries.slice(0,controls.count);
+  if(!entries.length){$("homeErr").textContent="這個範圍沒有題目";return;}
+  startRound(entries,currentMeta(name,""));
 });
 $("weakBtn").addEventListener("click",function(){
   var name=requireName();if(!name)return;
-  var type=$("type").value;
-  var prog=loadProgress(name);
-  var pool=selectedPool().filter(function(e){return prog[keyOf(e)]!=="correct";});
-  if(type==="chen")pool=pool.filter(function(e){return !isRecognition(e);});
-  if(!pool.length){$("homeErr").textContent="No weak words 太棒了！";return;}
-  startRound(shuffle(pool),typeLabelOf(type)+"（Weak words）",metaOf(name));
+  var prog=progressOf(name);
+  var entries=rangePool().filter(function(e){return prog[keyOf(e)]!=="correct";});
+  if(controls.type==="chen")entries=entries.filter(function(e){return !isRecognition(e);});
+  if(!entries.length){$("homeErr").textContent="沒有未作答，太棒了！";return;}
+  startRound(shuffle(entries),currentMeta(name,"（未作答）"));
 });
+function fmtDuration(ms){
+  var s=Math.round(ms/1000),m=Math.floor(s/60);
+  return m+" 分 "+(s%60)+" 秒";
+}
 function finish(){
+  session.finishedAt=Date.now();
   var total=session.questions.length,correct=session.correct;
   var pct=total?Math.round(correct/total*100):0;
   $("rName").textContent=session.name;
-  $("rVersion").textContent=session.version+" Book "+session.book;
-  $("rLesson").textContent=session.lessonLabel;
+  $("rDate").textContent=new Intl.DateTimeFormat("zh-TW",{timeZone:"Asia/Taipei",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hour12:false}).format(new Date(session.finishedAt));
+  $("rRange").textContent=session.rangeLabel;
   $("rType").textContent=session.typeLabel;
-  $("rScore").textContent=pct+"%";
-  $("rDetail").textContent=correct+" / "+total;
-  $("rWrong").innerHTML=session.wrong.length
-    ?"<span class='t'>錯字 Wrong words</span><br>"+session.wrong.map(function(e){return e.w+" = "+e.m;}).join("<br>")
-    :"<span class='t'>全部答對，太棒了！</span>";
+  $("rScore").textContent=correct+" / "+total;
+  $("rPct").textContent=pct+"%";
+  $("rTime").textContent=fmtDuration(session.finishedAt-session.startedAt);
+  var box=$("rWrongBox"),list=$("rWrongList");list.innerHTML="";
+  if(session.wrong.length){
+    box.className="wrongbox";
+    $("rWrongTitle").textContent="錯字（"+session.wrong.length+"）";
+    session.wrong.forEach(function(e){
+      var d=document.createElement("div");d.className="item";
+      d.textContent=e.w+"（"+e.p+"）= "+e.m;
+      list.appendChild(d);
+    });
+  }else{
+    box.className="wrongbox allright";
+    $("rWrongTitle").textContent="全部答對，太棒了！";
+  }
+  $("reviewBtn").textContent="Review mistakes 只練錯題（"+session.wrong.length+"）";
   $("reviewBtn").classList.toggle("hidden",session.wrong.length===0);
+  $("name").value=""; /* 完成一輪清空姓名欄，不帶入下一位 */
   show("report");
   sendRecord(total,correct,pct);
 }
 function sendRecord(total,correct,pct){
   if(!RECORD_ENDPOINT)return;
-  var now=new Date();
-  var tw=new Intl.DateTimeFormat("zh-TW",{timeZone:"Asia/Taipei",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false}).format(now);
-  var payload={datetime:tw,name:session.name,version:session.version,book:session.book,lesson:session.lessonLabel,
-    type:session.typeLabel,correct:correct,total:total,accuracy:pct,
+  var tw=new Intl.DateTimeFormat("zh-TW",{timeZone:"Asia/Taipei",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false}).format(new Date(session.finishedAt));
+  var payload={datetime:tw,name:session.name,range:session.rangeLabel,type:session.typeLabel,
+    correct:correct,total:total,accuracy:pct,duration:fmtDuration(session.finishedAt-session.startedAt),
     wrong:session.wrong.length?session.wrong.map(function(e){return e.w;}).join(", "):"無"};
   try{fetch(RECORD_ENDPOINT,{method:"POST",headers:{"Content-Type":"text/plain"},body:JSON.stringify(payload)}).catch(function(){});}catch(e){}
 }
 $("againBtn").addEventListener("click",function(){
-  startRound(shuffle(session.entries),session.typeLabel,
-    {name:session.name,version:session.version,book:session.book,lessonLabel:session.lessonLabel});
+  startRound(shuffle(session.entries),
+    {name:session.name,type:session.type,typeLabel:session.typeLabel,rangeLabel:session.rangeLabel,rangePool:session.rangePool});
 });
 $("reviewBtn").addEventListener("click",function(){
   if(!session.wrong.length)return;
-  startRound(shuffle(session.wrong),session.typeLabel+"（Review mistakes）",
-    {name:session.name,version:session.version,book:session.book,lessonLabel:session.lessonLabel});
+  startRound(shuffle(session.wrong),
+    {name:session.name,type:session.type,typeLabel:session.typeLabel+"（Review mistakes）",rangeLabel:session.rangeLabel,rangePool:session.rangePool});
 });
-$("homeBtn").addEventListener("click",function(){
-  stopAudio();session=null;$("name").value="";$("homeErr").textContent="";show("home");
-});
+function goHome(){
+  clearAutoTimer();
+  stopAudio();session=null;$("name").value="";$("homeErr").textContent="";
+  updateStats();show("home");
+}
+$("homeBtn").addEventListener("click",goHome);
+$("quizHomeBtn").addEventListener("click",goHome);
+
+if(sessionStorage.getItem("yuanVocabUnlocked")==="1"){show("home");}else{show("gate");}
 </script>
 </body>
 </html>
